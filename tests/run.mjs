@@ -44,6 +44,12 @@ try {
   const pages = await readFile(path.join(root, "skills/godskill-design/references/pages.md"), "utf8");
   assert(floor.includes("prefers-reduced-motion"), "floor must require reduced motion");
   assert(pages.includes("section count"), "page kinds must reject a section quota");
+  const library = JSON.parse(await readFile(path.join(root, "skills/godskill-design/references/library.json"), "utf8"));
+  assert(library.baseline.length === 13, "library needs the 13 baseline studios");
+  assert(library.references.length === 100, "library needs 100 more award references");
+  assert(library.references.every((item) => item.url && item.awardUrl && item.reachChars >= 200), "each award reference needs a live URL and a Reach read");
+  assert(library.motionReels.length >= 8, "library needs motion reels");
+  assert(themeSkill.includes("library.md"), "the skill must point at the reference library");
   assert(!themeSkill.includes("npx skills add Leonxlnx/taste-skill"), "the skill must not install taste-skill");
   assert(!themeSkill.includes("nutlope/hallmark"), "the skill must not install Hallmark");
   for (const source of [

@@ -19,10 +19,11 @@ If the subject is missing, propose one concrete subject and continue. A cafe, a 
 
 Need references that match the job, not the vibe word.
 
-1. Search with the tools already in the session.
-2. If search or fetch fails, returns a shell, or the source is YouTube, Bilibili, GitHub, or another Reach channel, follow [reach.md](reach.md).
-3. Keep 3 to 5 references. One is a clone risk. Ten is an average.
-4. For each reference, record the URL, what job it does well, and what must not be copied.
+1. Check [library.md](library.md) for a baseline studio or an award-listed site that does the same job.
+2. Search with the tools already in the session.
+3. If search or fetch fails, returns a shell, or the source is YouTube, Bilibili, GitHub, or another Reach channel, follow [reach.md](reach.md).
+4. Keep 3 to 5 references. One is a clone risk. Ten is an average.
+5. For each reference, record the URL, what job it does well, and what must not be copied.
 
 Design libraries such as Refero or Mobbin are valid reference sources when they are available. Use them the same way: several references, one locked direction.
 

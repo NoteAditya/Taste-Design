@@ -1,0 +1,1135 @@
+{
+  "collected": "2026-12-22",
+  "method": "Agent Reach web search and read, plus the public award page for the live URL. A text read is not a visual study.",
+  "baseline": [
+    {
+      "name": "Olya Bychkova / Olive Art Core",
+      "url": "https://oliveartcore.space/",
+      "role": "Brand and campaign portfolio. The first screen is one product photograph, not a headline."
+    },
+    {
+      "name": "Bizarre Bunny",
+      "url": "https://bizarrebunny.com/",
+      "also": "https://studio.bizarrebunny.com/",
+      "role": "AI commercial production. The named domain showed an under-construction notice and pointed to the studio site."
+    },
+    {
+      "name": "Venkat Visuals",
+      "url": "https://venkatvisuals.in/",
+      "role": "Ad studio. The first screen is one illustrated scene with a short promise."
+    },
+    {
+      "name": "Interact Studio",
+      "url": "https://interactstudio.space/",
+      "role": "Interactive media studio. The first screen asks one question and shows the interaction."
+    },
+    {
+      "name": "Freshman",
+      "url": "https://freshman.tv/",
+      "role": "Production company. The work is a film strip under a large wordmark."
+    },
+    {
+      "name": "Pure Cinema",
+      "url": "https://purecinema.tv/",
+      "role": "Video production. The first screen is the name, with place and service at the edges."
+    },
+    {
+      "name": "Instrument",
+      "url": "https://instrument.com/",
+      "role": "Brand and product studio. The name is the image, and the work title follows at a large size."
+    },
+    {
+      "name": "Pentagram",
+      "url": "https://pentagram.com/",
+      "role": "Design consultancy. The work grid is the page. A project can be opened without leaving the grid."
+    },
+    {
+      "name": "BLAED Agency",
+      "url": "https://blaedagency.com/",
+      "role": "Fashion production. Wide type, film strips, and a short service line."
+    },
+    {
+      "name": "COLLINS",
+      "url": "https://wearecollins.com/",
+      "role": "Brand agency. One sentence on an open ground, with proof kept small."
+    },
+    {
+      "name": "Huge",
+      "url": "https://hugeinc.com/",
+      "role": "Digital agency. One seasonal object and one word on a dark ground."
+    },
+    {
+      "name": "Active Theory",
+      "url": "https://activetheory.net/",
+      "role": "Creative digital experiences. The public read asked for JavaScript, and the capture browser was refused, so the look was not studied."
+    },
+    {
+      "name": "Gold Front",
+      "url": "https://goldfront.com/",
+      "role": "Category design studio. A large claim, one mark, and a short set of questions."
+    }
+  ],
+  "references": [
+    {
+      "name": "Neue Academy \u2014 Learn by Building",
+      "url": "https://www.theneue.academy/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/neue-academy",
+      "note": "Neue Academy is the ultimate academy for builders to ship world-class digital products, engineered for the AI era, designed by human taste.",
+      "reachTitle": "Neue Academy \u2014 Learn by Building",
+      "reachChars": 1913
+    },
+    {
+      "name": "\u0110\u1ea1t \u0110\u1ed7 \u2014 Brand Identity Designer",
+      "url": "https://datdo.info/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/at-o-portfolio-website",
+      "note": "An immersive portfolio for Vietnamese brand identity designer \u0110\u1ea1t \u0110\u1ed7, quietly capturing the craft, culture and calm of the work. It presents selected work in brand identity, logo design, typography, and packaging, including logos for Ph\u00ea La and Cocoon Vietnam ",
+      "reachTitle": "\u0110\u1ea1t \u0110\u1ed7 \u2014 Brand Identity Designer",
+      "reachChars": 8578
+    },
+    {
+      "name": "AFTER US : THE FALL \u00b7 Every human is gone",
+      "url": "https://afterus.30fps.studio/",
+      "kind": "motion",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/after-us",
+      "note": "AFTER US is an immersive cinematic experience exploring a world long after humanity disappears, where nature reclaims the Earth and the remnants of civilization tell the story of what we left behind.",
+      "reachTitle": "AFTER US : THE FALL \u00b7 Every human is gone",
+      "reachChars": 360
+    },
+    {
+      "name": "A New Home for My Work",
+      "url": "https://jeanmarcledoux.com/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/the-manor",
+      "note": "A portfolio built as a moonlit manor. Visitors walk a 3D house in the browser, solve a puzzle in each room to collect the pieces of a key, and find real work along the way: the agency, essays, films and music. A painted scroll tour carries the same house for p",
+      "reachTitle": "A New Home for My Work",
+      "reachChars": 4161
+    },
+    {
+      "name": "Home",
+      "url": "https://www.cartier.com/en-fr/intothewild",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/cartier-into-the-wild",
+      "note": "Explore the extraordinary fables of Cartier\u2019s Into the Wild through an immersive and interactive journey.",
+      "reachTitle": "Home",
+      "reachChars": 52058
+    },
+    {
+      "name": "D-LAB \u2014 Daiki Fujita",
+      "url": "https://lab.daikifujita.com/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/d-lab",
+      "note": "Daiki Fujita's playground. Experiments in digital creativity. D-LAB collects my experimental work, and the site itself is an experiment. Play four interactive studies (Pulse, Form, Scale, Orbit) and your results print an original poster. Turn on the camera and",
+      "reachTitle": "D-LAB \u2014 Daiki Fujita",
+      "reachChars": 352
+    },
+    {
+      "name": "The Last Reviews \u2014 What\u2019s gone should never be forgotten.",
+      "url": "https://thelastreviews-amnisite.com/en/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/the-last-reviews",
+      "note": "The Last Reviews turns surviving reviews of destroyed places in Gaza into a living archive, preserving the memory of the life that once filled them.",
+      "reachTitle": "The Last Reviews \u2014 What\u2019s gone should never be forgotten.",
+      "reachChars": 2555
+    },
+    {
+      "name": "We're 22 \u2014 dance-dance",
+      "url": "https://22.bstd.ru/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/bstd-agency-s-22nd-anniversary",
+      "note": "Interactive website for BSTD's 22nd anniversary: 24 clay characters dance at a disco. Spin a 3D sphere of dancers; each steps into a clock face and dances to music. Like your favourites to send hearts flying. Live shared ranking by views and likes, share pages",
+      "reachTitle": "We're 22 \u2014 dance-dance",
+      "reachChars": 3900
+    },
+    {
+      "name": "Unhued",
+      "url": "https://unhued.4wide.jp/en/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/unhued",
+      "note": "One day, the colours vanished from a peaceful forest. As a small light given a name, seek out three companions who have closed their hearts, win them over, and climb the old tree together to bring the colour back. A short exploration game built with Three.js. ",
+      "reachTitle": "Unhued",
+      "reachChars": 1530
+    },
+    {
+      "name": "A DAY \u2014 Seasons of Youth",
+      "url": "https://aday.daikifujita.com/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/a-day-seasons-of-youth",
+      "note": "One day in the lives of two young people. The same road, from dawn to dusk, through all four seasons of Japan.",
+      "reachTitle": "A DAY \u2014 Seasons of Youth",
+      "reachChars": 300
+    },
+    {
+      "name": "2026.zip \u2014 A year of work, compressed | makemepulse",
+      "url": "https://rewind-2026.makemepulse.com/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/2026-zip",
+      "note": "**// FWA i:** Makemepulse turns its own year-in-review into a desktop you physically unzip, and keeps that joke running on every single card rather than spending it on the hero.",
+      "reachTitle": "2026.zip \u2014 A year of work, compressed | makemepulse",
+      "reachChars": 13290
+    },
+    {
+      "name": "HUMO \u2014 la bevanda umami, salata e proteica",
+      "url": "https://drinkhumo.it/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/humo",
+      "note": "// BUILT TO:Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score] \u2014 Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard\u25b6",
+      "reachTitle": "HUMO \u2014 la bevanda umami, salata e proteica",
+      "reachChars": 10419
+    },
+    {
+      "name": "The Spark: an interactive short by Ethan Chiu",
+      "url": "https://spark.ethanchiu.io/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/the-spark",
+      "note": "\"At times our own light goes out and is rekindled by a spark from another person.\" An interactive short.",
+      "reachTitle": "The Spark: an interactive short by Ethan Chiu",
+      "reachChars": 953
+    },
+    {
+      "name": "Michael Bay - Filmmaker | Transformers, Bad Boys Director",
+      "url": "https://www.michaelbay.studio/",
+      "kind": "motion",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/michael-bay-studio",
+      "note": "Film production studio website for award-winning American film director and producer Michael Bay",
+      "reachTitle": "Michael Bay - Filmmaker | Transformers, Bad Boys Director",
+      "reachChars": 23964
+    },
+    {
+      "name": "Who\u2019s on your podium? - Explore the /nk.awards",
+      "url": "https://awards.nk.studio/?lang=en",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/nk-awards-built-by-us",
+      "note": "We turned /nk.studio\u2019s team awards into a 3D party starring all 26 of us and our three dogs. Change the music and we change our moves. Choose \u201cJust play\u201d to build a podium for each of our six values. At the ceremony, the winners assemble the slash in our logo,",
+      "reachTitle": "Who\u2019s on your podium? - Explore the /nk.awards",
+      "reachChars": 1291
+    },
+    {
+      "name": "Katia Smet \u2022 Creative developer",
+      "url": "https://katiasmet.com/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/katia-smet-portfolio",
+      "note": "**// FWA i:** Makemepulse turns its own year-in-review into a desktop you physically unzip, and keeps that joke running on every single card rather than spending it on the hero.",
+      "reachTitle": "Katia Smet \u2022 Creative developer",
+      "reachChars": 640
+    },
+    {
+      "name": "Continuance - A novel by Chris Bennett",
+      "url": "https://continuance.ai/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/continuance",
+      "note": "An immersive promotional experience for Continuance, a near-future novel by Chris Bennett exploring memory, identity, and technology. The website brings the book\u2019s world to life before the reader turns the first page.",
+      "reachTitle": "Continuance - A novel by Chris Bennett",
+      "reachChars": 1588
+    },
+    {
+      "name": "2xA \u2014 Home",
+      "url": "https://2xa.studio/",
+      "kind": "motion",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/2xa-studio",
+      "note": "2xA is a code-driven design studio between Athens & Amsterdam, working across identity, digital experiences and generative systems. The website acts as portfolio and playground, using interactive code-based experiments to reveal the studio\u2019s process, where rul",
+      "reachTitle": "2xA \u2014 Home",
+      "reachChars": 5690
+    },
+    {
+      "name": "SnowChamps \u2014 The Most Wonderful Ride of the Year",
+      "url": "https://snowchamps.winsen.no/",
+      "kind": "website",
+      "award": "FWA",
+      "awardUrl": "https://thefwa.com/w/snowchamps",
+      "note": "Grab your sled and hit the snow. SnowChamps takes you down 46 tracks, from Norwegian fjords and Swiss peaks to Iceland's volcanoes and Yosemite's firefall. Throw snowballs, boost through gates, dodge thieves and watch out for the giant troll. Original music an",
+      "reachTitle": "SnowChamps \u2014 The Most Wonderful Ride of the Year",
+      "reachChars": 4284
+    },
+    {
+      "name": "Shah Studios",
+      "url": "https://shahstudios.xyz/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/shah-studios",
+      "note": "",
+      "reachTitle": "Shah Studios",
+      "reachChars": 1693
+    },
+    {
+      "name": "Bushkoppies | Sports Is Culture",
+      "url": "https://bushkoppies.com/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/bushkoppies",
+      "note": "",
+      "reachTitle": "Bushkoppies | Sports Is Culture",
+      "reachChars": 9695
+    },
+    {
+      "name": "PRO ART FILMS | Creative Production Studio",
+      "url": "https://proartfilms.co/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/pro-art-films",
+      "note": "",
+      "reachTitle": "PRO ART FILMS | Creative Production Studio",
+      "reachChars": 2342
+    },
+    {
+      "name": "Frank Elstner \u2013 Top, die Wette gilt.",
+      "url": "https://www.frankelstner.de/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/frank-elstner",
+      "note": "",
+      "reachTitle": "Frank Elstner \u2013 Top, die Wette gilt.",
+      "reachChars": 23844
+    },
+    {
+      "name": "ZOO Productions Berlin \u2013 Filmproduktion f\u00fcr Show, Doku, Fiction & Branded Content",
+      "url": "https://zooproductions.de/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/zoo-productions",
+      "note": "",
+      "reachTitle": "ZOO Productions Berlin \u2013 Filmproduktion f\u00fcr Show, Doku, Fiction & Branded Content",
+      "reachChars": 23249
+    },
+    {
+      "name": "Film - 4WIDE",
+      "url": "https://film.4wide.jp/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/film",
+      "note": "",
+      "reachTitle": "Film - 4WIDE",
+      "reachChars": 9772
+    },
+    {
+      "name": "Studio Finity \u2014 Creative & Technology Studio",
+      "url": "https://studio-finity.com/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/studio-finity",
+      "note": "",
+      "reachTitle": "Studio Finity \u2014 Creative & Technology Studio",
+      "reachChars": 4723
+    },
+    {
+      "name": "What Drama Is This? Find Short Dramas by Screenshot | Shorthunt",
+      "url": "https://shorthunt.app/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/shorthunt",
+      "note": "",
+      "reachTitle": "What Drama Is This? Find Short Dramas by Screenshot | Shorthunt",
+      "reachChars": 20888
+    },
+    {
+      "name": "Parikrama \u00b7 Aerial films and photographs by Atul",
+      "url": "https://parikrama.world/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/parikrama",
+      "note": "",
+      "reachTitle": "Parikrama \u00b7 Aerial films and photographs by Atul",
+      "reachChars": 1216
+    },
+    {
+      "name": "Design that makes you unmistakable \u2014 garcy.studio",
+      "url": "https://www.garcy.studio/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/garcy-studio",
+      "note": "",
+      "reachTitle": "Design that makes you unmistakable \u2014 garcy.studio",
+      "reachChars": 65811
+    },
+    {
+      "name": "Dominik Kostolnik | Tonmeister & Sounddesigner f\u00fcr Film",
+      "url": "https://www.dkton.at/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/dominik-kostolnik",
+      "note": "",
+      "reachTitle": "Dominik Kostolnik | Tonmeister & Sounddesigner f\u00fcr Film",
+      "reachChars": 5009
+    },
+    {
+      "name": "11 Production",
+      "url": "https://odin11adtsat.ru/en/production",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/11-production-portfolio",
+      "note": "",
+      "reachTitle": "11 Production",
+      "reachChars": 41092
+    },
+    {
+      "name": "Kiss | Brands that Kiss",
+      "url": "https://kissbranding.co.uk/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/kiss-branding",
+      "note": "",
+      "reachTitle": "Kiss | Brands that Kiss",
+      "reachChars": 4195
+    },
+    {
+      "name": "The FWA \u2014 Top 100 Wallpapers of All Time",
+      "url": "https://thefwa.co.uk/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/fwa-top-100-wallpapers",
+      "note": "",
+      "reachTitle": "The FWA \u2014 Top 100 Wallpapers of All Time",
+      "reachChars": 1083
+    },
+    {
+      "name": "Hyundai | Your Perfect Partner",
+      "url": "https://hyundaiksa.com/en/mynaghi/yourperfectpartner",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/your-perfect-partner",
+      "note": "",
+      "reachTitle": "Hyundai | Your Perfect Partner",
+      "reachChars": 3730
+    },
+    {
+      "name": "Pradinis puslapis - Kinopavasaris",
+      "url": "https://kinopavasaris.lt/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/kino-pavasaris",
+      "note": "",
+      "reachTitle": "Pradinis puslapis - Kinopavasaris",
+      "reachChars": 15765
+    },
+    {
+      "name": "DOCK9 | Commercial Production Studio | Toronto & Beyond",
+      "url": "https://dock9.tv/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/dock9",
+      "note": "",
+      "reachTitle": "DOCK9 | Commercial Production Studio | Toronto & Beyond",
+      "reachChars": 21918
+    },
+    {
+      "name": "Home | FOX Studio Lot",
+      "url": "https://foxstudiolot.com/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/fox-studio-lot",
+      "note": "",
+      "reachTitle": "Home | FOX Studio Lot",
+      "reachChars": 37792
+    },
+    {
+      "name": "BESSINSKI \u2014 Site officiel",
+      "url": "https://bessinski.netlify.app/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/bessinski-immersive-music",
+      "note": "",
+      "reachTitle": "BESSINSKI \u2014 Site officiel",
+      "reachChars": 4673
+    },
+    {
+      "name": "Cuetone Media \u00b7 Stories with craft, clarity, and bite.",
+      "url": "https://cuetone.co.nz/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/cuetone-media-1",
+      "note": "",
+      "reachTitle": "Cuetone Media \u00b7 Stories with craft, clarity, and bite.",
+      "reachChars": 20046
+    },
+    {
+      "name": "Agence de communication & publicit\u00e9 \u00e0 Poitiers | Sowoo",
+      "url": "https://www.sowoo.fr/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/sowoo-fr",
+      "note": "",
+      "reachTitle": "Agence de communication & publicit\u00e9 \u00e0 Poitiers | Sowoo",
+      "reachChars": 10815
+    },
+    {
+      "name": "Huxley | Home",
+      "url": "https://www.huxleysaga.com/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/huxley-saga",
+      "note": "",
+      "reachTitle": "Huxley | Home",
+      "reachChars": 2614
+    },
+    {
+      "name": "ASA\u00ae Piece \u2014 Full-service production company",
+      "url": "https://www.asapiece.com/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/asa-r-piece",
+      "note": "",
+      "reachTitle": "ASA\u00ae Piece \u2014 Full-service production company",
+      "reachChars": 12383
+    },
+    {
+      "name": "Piven Ilya \u2014 Web & Motion Designer",
+      "url": "https://pivenilya.com/",
+      "kind": "motion",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/piven-ilya-web-motion",
+      "note": "",
+      "reachTitle": "Piven Ilya \u2014 Web & Motion Designer",
+      "reachChars": 24786
+    },
+    {
+      "name": "Agence brand et web : strat\u00e9gie, site, marque, GEO | Norry",
+      "url": "https://agencenorry.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/agence-norry-web-agency",
+      "note": "",
+      "reachTitle": "Agence brand et web : strat\u00e9gie, site, marque, GEO | Norry",
+      "reachChars": 9294
+    },
+    {
+      "name": "Helios Tradition | Fr\u00e9d\u00e9ric Jouvenot",
+      "url": "https://www.fjouvenot.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/frederic-jouvenot",
+      "note": "",
+      "reachTitle": "Helios Tradition | Fr\u00e9d\u00e9ric Jouvenot",
+      "reachChars": 5238
+    },
+    {
+      "name": "Gui Ferreira \u2014 Product & Customer Experience Strategist for the AI Era",
+      "url": "https://guiferreira.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/gui-ferreira-building-products-people-love",
+      "note": "",
+      "reachTitle": "Gui Ferreira \u2014 Product & Customer Experience Strategist for the AI Era",
+      "reachChars": 9093
+    },
+    {
+      "name": "SILENCIO \u00ae SUPERMARKET",
+      "url": "https://silencio.es/supermarket",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/silencio-supermarket",
+      "note": "",
+      "reachTitle": "SILENCIO \u00ae SUPERMARKET",
+      "reachChars": 898
+    },
+    {
+      "name": "Amit Peretz \u2013 Brand Designer & Creative Director",
+      "url": "https://www.amitchdesign.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/amitch-design",
+      "note": "",
+      "reachTitle": "Amit Peretz \u2013 Brand Designer & Creative Director",
+      "reachChars": 1826
+    },
+    {
+      "name": "Kim Gordon Designs | Home",
+      "url": "https://www.kimgordondesigns.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/kim-gordon-designs",
+      "note": "",
+      "reachTitle": "Kim Gordon Designs | Home",
+      "reachChars": 3874
+    },
+    {
+      "name": "Matt Litherland",
+      "url": "https://uixmat.dev/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/uixmat",
+      "note": "",
+      "reachTitle": "Matt Litherland",
+      "reachChars": 326
+    },
+    {
+      "name": "Pellucid \u2014 websites, CGI films, AI services",
+      "url": "https://pellucid.studio/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/pellucid-studio",
+      "note": "",
+      "reachTitle": "Pellucid \u2014 websites, CGI films, AI services",
+      "reachChars": 1444
+    },
+    {
+      "name": "SPH!NX \u2014 Design studio of Javier Aguirre",
+      "url": "https://www.sphinxisdesign.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/sph-nx",
+      "note": "",
+      "reachTitle": "SPH!NX \u2014 Design studio of Javier Aguirre",
+      "reachChars": 8570
+    },
+    {
+      "name": "Gavril&Co \u2013 multidisciplinary design studio",
+      "url": "https://www.gavrilenko.fr/en/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/gavril-co",
+      "note": "",
+      "reachTitle": "Gavril&Co \u2013 multidisciplinary design studio",
+      "reachChars": 4280
+    },
+    {
+      "name": "Baseline | Brand identity systems, designed and built",
+      "url": "https://www.baseline.agency/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/baseline-studio",
+      "note": "",
+      "reachTitle": "Baseline | Brand identity systems, designed and built",
+      "reachChars": 66753
+    },
+    {
+      "name": "Four Stripes | B2B brand identity and Webflow websites, Perth",
+      "url": "https://fourstripes.com.au/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/four-stripes",
+      "note": "",
+      "reachTitle": "Four Stripes | B2B brand identity and Webflow websites, Perth",
+      "reachChars": 3033
+    },
+    {
+      "name": "Eli Zapa \u2014 Multi Disciplinary Designer",
+      "url": "http://elizapa.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/eli-zapa-portfolio",
+      "note": "",
+      "reachTitle": "Eli Zapa \u2014 Multi Disciplinary Designer",
+      "reachChars": 663
+    },
+    {
+      "name": "Almost Human \u2014 Business, Design & Tech",
+      "url": "https://almosthuman.tech/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/almost-human-tech",
+      "note": "",
+      "reachTitle": "Almost Human \u2014 Business, Design & Tech",
+      "reachChars": 35328
+    },
+    {
+      "name": "Satellite Tasking Interface Design: Kestrel Case Study",
+      "url": "https://fuselabcreative.com/our-projects/kestrel/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/kestrel",
+      "note": "",
+      "reachTitle": "Satellite Tasking Interface Design: Kestrel Case Study",
+      "reachChars": 4446
+    },
+    {
+      "name": "BeBoldr Studios \u00b7 Websites that catch the wind",
+      "url": "https://www.beboldr-studios.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/beboldr-studios",
+      "note": "",
+      "reachTitle": "BeBoldr Studios \u00b7 Websites that catch the wind",
+      "reachChars": 27787
+    },
+    {
+      "name": "designplus \u2014 Xmas Edit | \u0397 \u03bc\u03b1\u03b3\u03b5\u03af\u03b1 \u03c4\u03ce\u03c1\u03b1 \u03be\u03b5\u03ba\u03b9\u03bd\u03ac",
+      "url": "http://xmas.designplus.gr/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/designplus-xmas-edit",
+      "note": "",
+      "reachTitle": "designplus \u2014 Xmas Edit | \u0397 \u03bc\u03b1\u03b3\u03b5\u03af\u03b1 \u03c4\u03ce\u03c1\u03b1 \u03be\u03b5\u03ba\u03b9\u03bd\u03ac",
+      "reachChars": 14603
+    },
+    {
+      "name": "Quynh Cao (Zizi) - Folio",
+      "url": "https://quynh.moe/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/quynh-folio",
+      "note": "",
+      "reachTitle": "Quynh Cao (Zizi) - Folio",
+      "reachChars": 2619
+    },
+    {
+      "name": "Agence web \u00e0 Auch : cr\u00e9ation de sites et SEO - Madame D\u00e9veloppe",
+      "url": "https://madame-developpe.fr/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/madame-developpe",
+      "note": "",
+      "reachTitle": "Agence web \u00e0 Auch : cr\u00e9ation de sites et SEO - Madame D\u00e9veloppe",
+      "reachChars": 117035
+    },
+    {
+      "name": "Casa Momo \u2022 Boutique Apartments in Graz",
+      "url": "https://www.casamomo.at/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/casa-momo",
+      "note": "",
+      "reachTitle": "Casa Momo \u2022 Boutique Apartments in Graz",
+      "reachChars": 3983
+    },
+    {
+      "name": "JOSE SENTIS \u2014 CREATIVE DEVELOPER",
+      "url": "https://josesentis.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/jose-sentis",
+      "note": "",
+      "reachTitle": "JOSE SENTIS \u2014 CREATIVE DEVELOPER",
+      "reachChars": 2550
+    },
+    {
+      "name": "Alaa Alnuaimi \u2014 Creative Director",
+      "url": "https://alaa.works/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/alaa-alnuaimi",
+      "note": "",
+      "reachTitle": "Alaa Alnuaimi \u2014 Creative Director",
+      "reachChars": 1879
+    },
+    {
+      "name": "Zuppo - Webflow HTML website template",
+      "url": "https://zuppo.webflow.io/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/zuppo",
+      "note": "",
+      "reachTitle": "Zuppo - Webflow HTML website template",
+      "reachChars": 19314
+    },
+    {
+      "name": "The Meridian Bureau | Websites, Google Ads & AI SEO in Miami",
+      "url": "https://themeridianbureau.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/the-meridian-bureau",
+      "note": "",
+      "reachTitle": "The Meridian Bureau | Websites, Google Ads & AI SEO in Miami",
+      "reachChars": 16222
+    },
+    {
+      "name": "BY INTENTION | UX & Engineering Studio f\u00fcr digitale Produkte",
+      "url": "http://www.byintention.de/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/by-intention",
+      "note": "",
+      "reachTitle": "BY INTENTION | UX & Engineering Studio f\u00fcr digitale Produkte",
+      "reachChars": 7835
+    },
+    {
+      "name": "Digital Marketing Agency \u2014 Strategy, SEO & Web | Simply Works",
+      "url": "https://www.simplyworks.agency/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/simply-works",
+      "note": "",
+      "reachTitle": "Digital Marketing Agency \u2014 Strategy, SEO & Web | Simply Works",
+      "reachChars": 6851
+    },
+    {
+      "name": "99grit \u00b7 insurance design studio",
+      "url": "https://www.99grit.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/99grit-design-studio",
+      "note": "",
+      "reachTitle": "99grit \u00b7 insurance design studio",
+      "reachChars": 14038
+    },
+    {
+      "name": "Sublyme Digital | Of all the agencies in the world",
+      "url": "https://sublymedigital.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/sublyme-digital",
+      "note": "",
+      "reachTitle": "Sublyme Digital | Of all the agencies in the world",
+      "reachChars": 6362
+    },
+    {
+      "name": "Daddy Yankee | Official Website",
+      "url": "https://daddyyankee.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/daddy-yankee",
+      "note": "",
+      "reachTitle": "Daddy Yankee | Official Website",
+      "reachChars": 10408
+    },
+    {
+      "name": "Novel Digital | Digital Marketing Agency in Cyprus",
+      "url": "https://noveldigital.pro/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/novel-digital-agency-1",
+      "note": "",
+      "reachTitle": "Novel Digital | Digital Marketing Agency in Cyprus",
+      "reachChars": 3422
+    },
+    {
+      "name": "Dayeon Choi \u2014 Product Designer, Auckland",
+      "url": "https://www.dayeon.design/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/dayeon-choi-portfolio",
+      "note": "",
+      "reachTitle": "Dayeon Choi \u2014 Product Designer, Auckland",
+      "reachChars": 3268
+    },
+    {
+      "name": "Bra-ko \u2014 Digital studio for brands, websites, apps and AI",
+      "url": "https://www.bra-ko.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/bra-ko-r-studio",
+      "note": "",
+      "reachTitle": "Bra-ko \u2014 Digital studio for brands, websites, apps and AI",
+      "reachChars": 21612
+    },
+    {
+      "name": "Yogi Suria \u2014 Design Engineer",
+      "url": "https://ysuriadesign.co/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/yogi-suria-one-thread",
+      "note": "",
+      "reachTitle": "Yogi Suria \u2014 Design Engineer",
+      "reachChars": 941
+    },
+    {
+      "name": "Arc \u00a9'26",
+      "url": "https://www.arcmarumo.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/arcs-portfolio",
+      "note": "",
+      "reachTitle": "Arc \u00a9'26",
+      "reachChars": 1672
+    },
+    {
+      "name": "Brand Design & Website Design | TPS",
+      "url": "https://tps.world/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/tps",
+      "note": "",
+      "reachTitle": "Brand Design & Website Design | TPS",
+      "reachChars": 11402
+    },
+    {
+      "name": "H&F-Studio | Independent Creative Studio",
+      "url": "https://hfstd.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/h-f-studio-1",
+      "note": "",
+      "reachTitle": "H&F-Studio | Independent Creative Studio",
+      "reachChars": 22636
+    },
+    {
+      "name": "Viki Studio \u2014 Brand, digital, motion studio",
+      "url": "https://viki-studio.com/en/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/viki-studio",
+      "note": "",
+      "reachTitle": "Viki Studio \u2014 Brand, digital, motion studio",
+      "reachChars": 3547
+    },
+    {
+      "name": "High-end branding studio",
+      "url": "https://unhide.be/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/unhide-1",
+      "note": "",
+      "reachTitle": "High-end branding studio",
+      "reachChars": 12590
+    },
+    {
+      "name": "EYDEV \u00b7 Websites, die aus Besuchern G\u00e4ste machen",
+      "url": "https://eydev.it/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/eydev",
+      "note": "",
+      "reachTitle": "EYDEV \u00b7 Websites, die aus Besuchern G\u00e4ste machen",
+      "reachChars": 3405
+    },
+    {
+      "name": "Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam",
+      "url": "http://chandebootcamp.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/chande-bootcamp-2026",
+      "note": "",
+      "reachTitle": "Chande Bootcamp 2026 by Mingg Patreon - Design Community in Vietnam",
+      "reachChars": 6239
+    },
+    {
+      "name": "IARK BOUTIQUE DIGITAL AGENCY",
+      "url": "https://iark.gr/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/iark-boutique-digital-agency",
+      "note": "",
+      "reachTitle": "",
+      "reachChars": 7735
+    },
+    {
+      "name": "PANKO STUDIO",
+      "url": "https://www.panko.dk/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/panko-studio",
+      "note": "",
+      "reachTitle": "",
+      "reachChars": 8299
+    },
+    {
+      "name": "MATHI",
+      "url": "https://mathi.jp/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/mathi",
+      "note": "",
+      "reachTitle": "",
+      "reachChars": 669
+    },
+    {
+      "name": "ZEITLER DESIGN",
+      "url": "https://zeitlerdesign.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/zeitler-design-1",
+      "note": "",
+      "reachTitle": "",
+      "reachChars": 1152
+    },
+    {
+      "name": "VIBE STUDIO",
+      "url": "https://hellovibe.co/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/vibe-studio",
+      "note": "",
+      "reachTitle": "",
+      "reachChars": 1244
+    },
+    {
+      "name": "Access to Opportunity",
+      "url": "https://opportunity.waltonfamilyfoundation.org/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/where-opportunity-takes-root",
+      "note": "",
+      "reachTitle": "Access to Opportunity",
+      "reachChars": 20278
+    },
+    {
+      "name": "MIPS",
+      "url": "https://www.mips.com.au/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/mips",
+      "note": "",
+      "reachTitle": "",
+      "reachChars": 7269
+    },
+    {
+      "name": "Pr\u00e4gen H\u00e4tlen | Swiss watchmaking for the  crypto community.",
+      "url": "https://www.pragenhatlen.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/pragen-hatlen",
+      "note": "",
+      "reachTitle": "Pr\u00e4gen H\u00e4tlen | Swiss watchmaking for the  crypto community.",
+      "reachChars": 61797
+    },
+    {
+      "name": "ARCORD WEB STUDIO",
+      "url": "https://arcord.studio/en/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/arcord-web-studio",
+      "note": "",
+      "reachTitle": "",
+      "reachChars": 4606
+    },
+    {
+      "name": "ANDREY UBEYVOLK PORTFOLIO",
+      "url": "https://andreyubeyvolk.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/andrey-ubeyvolk-portfolio",
+      "note": "",
+      "reachTitle": "",
+      "reachChars": 288
+    },
+    {
+      "name": "THE CONTENT ARCHITECTURE",
+      "url": "https://www.contentarchitecture.dev/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/the-content-architecture",
+      "note": "",
+      "reachTitle": "",
+      "reachChars": 20208
+    },
+    {
+      "name": "FINE ACTS",
+      "url": "https://fineacts.co/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/fine-acts",
+      "note": "",
+      "reachTitle": "",
+      "reachChars": 1535
+    },
+    {
+      "name": "Ethiack",
+      "url": "https://ethiack.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/ethiack",
+      "note": "",
+      "reachTitle": "Ethiack",
+      "reachChars": 7868
+    },
+    {
+      "name": "Griflan Labs",
+      "url": "https://labs.griflan.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/griflan-labs",
+      "note": "",
+      "reachTitle": "Griflan Labs",
+      "reachChars": 7680
+    },
+    {
+      "name": "premotio \u2014 finished design into polished motion",
+      "url": "https://premotio.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/premotio",
+      "note": "",
+      "reachTitle": "premotio \u2014 finished design into polished motion",
+      "reachChars": 6779
+    },
+    {
+      "name": "Monet 100 \u2014 A century without Claude Monet \u00b7 3D gallery",
+      "url": "https://100yearsmonet.com/",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/monet-100",
+      "note": "",
+      "reachTitle": "Monet 100 \u2014 A century without Claude Monet \u00b7 3D gallery",
+      "reachChars": 5349
+    },
+    {
+      "name": "Architecture firm in Paris: renovation, refurbishment \u2014 PDA",
+      "url": "https://pda.archi/en",
+      "kind": "website",
+      "award": "Awwwards",
+      "awardUrl": "https://www.awwwards.com/sites/pda-architecture",
+      "note": "",
+      "reachTitle": "Architecture firm in Paris: renovation, refurbishment \u2014 PDA",
+      "reachChars": 3017
+    }
+  ],
+  "motionReels": [
+    {
+      "name": "Motion Design Reel 2020",
+      "url": "https://www.youtube.com/watch?v=1DZRjhYe658",
+      "author": "At Laude"
+    },
+    {
+      "name": "Motion Design Showreel 2025",
+      "url": "https://www.youtube.com/watch?v=hszNZTElIzE",
+      "author": "Bohdan Martovskyi"
+    },
+    {
+      "name": "3D Motion Design Showreel 2023",
+      "url": "https://www.youtube.com/watch?v=Kdi0I6YnbUI",
+      "author": "Sandro Motion"
+    },
+    {
+      "name": "Motion Show Reel 2027",
+      "url": "https://www.youtube.com/watch?v=jgImZj1uBBA",
+      "author": "Optious"
+    },
+    {
+      "name": "Motion Design Showreel 2023",
+      "url": "https://www.youtube.com/watch?v=jkPVT55GAOo",
+      "author": "Denis Gimaev"
+    },
+    {
+      "name": "Motion Graphics Reel",
+      "url": "https://www.youtube.com/watch?v=GV1_ZRBD_iQ",
+      "author": "DHD Films"
+    },
+    {
+      "name": "Motion Design and Animation Showreel 2023",
+      "url": "https://www.youtube.com/watch?v=RB0X7CojhZ8",
+      "author": "Will Taylor"
+    },
+    {
+      "name": "Motion design showreel 2024",
+      "url": "https://www.youtube.com/watch?v=oM64pxKoZVQ",
+      "author": "sutoxoriginals"
+    },
+    {
+      "name": "Motion Design Reel",
+      "url": "https://www.youtube.com/watch?v=wPnohSQBNlk",
+      "author": "Balala"
+    },
+    {
+      "name": "The Best Motion Design and Animation of 2026",
+      "url": "https://www.youtube.com/watch?v=ylXeuDp_8XM",
+      "author": "Ben Marriott"
+    },
+    {
+      "name": "Elevation, Motion Design Awards",
+      "url": "https://www.youtube.com/watch?v=UZ_EKqw8hyU",
+      "author": "Mondlicht Studios"
+    }
+  ],
+  "notRead": [
+    "CSS Design Awards returned a connection check. The read stopped there.",
+    "Active Theory refused the capture browser."
+  ]
+}

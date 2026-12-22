@@ -6,7 +6,7 @@ One skill for the taste style, the design theme, and the finished page of a webs
 
 The skill does not install Hallmark or Leonxlnx taste-skill. It uses the tools below, each for one job:
 
-1. **Agent Reach** finds and reads a public reference when ordinary fetch is missing or incomplete.
+1. **Agent Reach** finds and reads a public reference when ordinary fetch is missing or incomplete. The skill also keeps a library of baseline studios and award-listed sites.
 2. **The browser** captures and measures the rendered page. The screenshot is the ground truth.
 3. **The motion roster** walks 15 tools and keeps only the ones this theme needs.
 4. **REA** explains a hidden rendered mechanism only when the screenshot cannot.
