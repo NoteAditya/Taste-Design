@@ -26,7 +26,7 @@ For a declared interaction, use `capture-browser-scenario` with only the actions
 The skill's own capture script is enough for ordinary reference study:
 
 ```bash
-node skills/taste-design/scripts/taste.mjs capture <url> --out .taste/ref
+node skills/godskill-design/scripts/taste.mjs capture <url> --out .taste/ref
 ```
 
 ## Out of scope

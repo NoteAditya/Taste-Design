@@ -85,6 +85,37 @@ function audit() {
     }
   }
 
+  let css = "";
+  let blockedSheets = 0;
+  for (const sheet of document.styleSheets) {
+    try {
+      for (const rule of sheet.cssRules) css += `${rule.cssText}\n`;
+    } catch {
+      blockedSheets += 1;
+    }
+  }
+  const interactive = document.querySelector("a[href],button,input,select,textarea,[tabindex]");
+  if (interactive) {
+    if (!css && blockedSheets) {
+      warnings.push({
+        id: "focus-unread",
+        detail: "Stylesheets could not be read, so the focus rule was not checked.",
+      });
+    } else if (!/:focus-visible|:focus\b/.test(css)) {
+      fails.push({
+        id: "focus",
+        detail: "Interactive elements have no :focus or :focus-visible rule.",
+      });
+    }
+  }
+  const moves = /animation\s*:|transition\s*:|@keyframes/.test(css);
+  if (moves && !/prefers-reduced-motion/.test(css)) {
+    fails.push({
+      id: "reduced-motion",
+      detail: "The page animates and has no prefers-reduced-motion rule.",
+    });
+  }
+
   if (window.innerWidth <= 500) {
     for (const element of document.querySelectorAll("a,button")) {
       const box = element.getBoundingClientRect();

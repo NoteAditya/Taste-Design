@@ -2,6 +2,10 @@ node_modules/
 .taste/
 support/rea/
 support/rea-video/
+support/affectui/
+support/remotion/
 support/vendor/
+support/motion/node_modules/
+support/motion/package-lock.json
 *.log
 .DS_Store

@@ -7,7 +7,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 export PATH="$HOME/.local/bin:$PATH"
 
-mkdir -p "$ROOT/support/rea" "$ROOT/support/rea-video" "$ROOT/support/vendor"
+mkdir -p "$ROOT/support/rea" "$ROOT/support/rea-video" "$ROOT/support/affectui" "$ROOT/support/remotion" "$ROOT/support/vendor" "$ROOT/support/motion"
 
 if ! command -v uv >/dev/null 2>&1; then
   curl -LsSf https://astral.sh/uv/install.sh | sh
@@ -38,8 +38,28 @@ fetch_skill() {
 
 fetch_skill "https://github.com/morluto/rea.git" ".agents/skills/reverse-engineer-anything" "$ROOT/support/rea" "rea"
 fetch_skill "https://github.com/JuneYaooo/rea-video.git" "skills/rea-video" "$ROOT/support/rea-video" "rea-video"
+fetch_skill "https://github.com/flohoeller/affectui.git" "skills/affectui" "$ROOT/support/affectui" "affectui"
+fetch_skill "https://github.com/remotion-dev/skills.git" "skills/remotion-best-practices" "$ROOT/support/remotion" "remotion"
 
 npm install
+npm install --prefix "$ROOT/support/motion"
+
+if ! command -v blender >/dev/null 2>&1; then
+  if command -v apt-get >/dev/null 2>&1; then
+    sudo apt-get update -qq
+    sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq blender
+  else
+    echo "Blender is not installed. Install it from https://www.blender.org/download/." >&2
+  fi
+fi
+
+if ! command -v manim >/dev/null 2>&1; then
+  if command -v apt-get >/dev/null 2>&1; then
+    sudo apt-get update -qq
+    sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq build-essential python3-dev libcairo2-dev libpango1.0-dev pkg-config ffmpeg
+  fi
+  uv tool install manim
+fi
 
 if command -v uv >/dev/null 2>&1; then
   uv tool install --force "rea-video[ocr] @ git+https://github.com/JuneYaooo/rea-video"

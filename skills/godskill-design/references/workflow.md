@@ -19,10 +19,11 @@ If the subject is missing, propose one concrete subject and continue. A cafe, a 
 
 Need references that match the job, not the vibe word.
 
-1. Search with the tools already in the session.
-2. If search or fetch fails, returns a shell, or the source is YouTube, Bilibili, GitHub, or another Reach channel, follow [reach.md](reach.md).
-3. Keep 3 to 5 references. One is a clone risk. Ten is an average.
-4. For each reference, record the URL, what job it does well, and what must not be copied.
+1. Check [library.md](library.md) for a baseline studio or an award-listed site that does the same job.
+2. Search with the tools already in the session.
+3. If search or fetch fails, returns a shell, or the source is YouTube, Bilibili, GitHub, or another Reach channel, follow [reach.md](reach.md).
+4. Keep 3 to 5 references. One is a clone risk. Ten is an average.
+5. For each reference, record the URL, what job it does well, and what must not be copied.
 
 Design libraries such as Refero or Mobbin are valid reference sources when they are available. Use them the same way: several references, one locked direction.
 
@@ -31,8 +32,8 @@ Design libraries such as Refero or Mobbin are valid reference sources when they 
 For each reference that will influence the lock:
 
 ```bash
-node skills/taste-design/scripts/taste.mjs capture <url> --out .taste/refs/<name>
-node skills/taste-design/scripts/taste.mjs measure <url> --out .taste/refs/<name>
+node skills/godskill-design/scripts/taste.mjs capture <url> --out .taste/refs/<name>
+node skills/godskill-design/scripts/taste.mjs measure <url> --out .taste/refs/<name>
 ```
 
 Look at the screenshots. Then read the measurements. When they disagree, the screenshot wins. A color that covers a small decorative area is not the brand color.
@@ -79,17 +80,17 @@ Review the ledger against the brief. If a line would fit any similar page, rewri
 
 ## Build
 
-Build in the project's stack. Match the lock. Use real content from the brief. Mark invented facts as invented, and do not invent reviews, customers, or metrics.
+Build in the project's stack. Match the lock. Use real content from the brief. Mark invented facts as invented, and do not invent reviews, customers, or metrics. Choose the page kind in [pages.md](pages.md). Build the opening first and check it before the rest of the page.
 
 Marketing pages can carry a strong point of view. App UI should stay learnable: familiar controls, visible state, and density that fits the task.
 
 ## Check and critique
 
 ```bash
-node skills/taste-design/scripts/taste.mjs capture <local-url> --out .taste/build
-node skills/taste-design/scripts/taste.mjs check <local-url>
+node skills/godskill-design/scripts/taste.mjs capture <local-url> --out .taste/build
+node skills/godskill-design/scripts/taste.mjs check <local-url>
 ```
 
-Look at the screenshots after the checker passes. The checker catches overflow, missing names, weak contrast, and console errors. It does not decide taste. Critique does.
+Look at the screenshots after the checker passes. The checker catches overflow, missing names, weak contrast, missing focus rules, missing reduced-motion rules, and console errors. It does not decide taste. The floor and the critique do. Read [floor.md](floor.md).
 
 Fix, recapture, and stop when the open fails are gone.

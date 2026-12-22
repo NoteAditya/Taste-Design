@@ -1,0 +1,24 @@
+{
+  "name": "taste-motion-support",
+  "private": true,
+  "description": "Local installs of the motion libraries used by godskill-design. Not committed as source.",
+  "type": "module",
+  "dependencies": {
+    "@createjs/tweenjs": "2.0.0-beta.4",
+    "@motion-canvas/core": "3.17.2",
+    "animejs": "5.1.0",
+    "gifenc": "1.0.3",
+    "konva": "10.14.0",
+    "lottie-web": "5.13.0",
+    "lume": "0.3.0-alpha.46",
+    "motion": "15.0.3",
+    "ola": "1.2.2",
+    "remotion": "4.0.551",
+    "shifty": "3.0.9",
+    "tweenjs": "1.0.2",
+    "two.js": "0.8.26"
+  },
+  "overrides": {
+    "parse5": "8.1.1"
+  }
+}
