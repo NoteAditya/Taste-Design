@@ -9,7 +9,7 @@ const command = process.argv[2];
 const args = parseArgs(process.argv.slice(3));
 
 function usage() {
-  console.log(`taste-design
+  console.log(`godskill-design
 
   taste.mjs capture <url-or-file> [--out dir] [--widths 1440,390] [--full-page]
   taste.mjs measure <url-or-file> [--out dir] [--width 1440]

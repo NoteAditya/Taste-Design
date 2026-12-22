@@ -1,6 +1,8 @@
 # Support catalog
 
-`taste-design` is the design skill. The tools below answer one kind of question each. They are installed locally. This repository does not vendor their source.
+`godskill-design` is the design skill. The tools below answer one kind of question each. They are installed locally. This repository does not vendor their source.
+
+Hallmark and Leonxlnx taste-skill are not installed. This skill chooses a theme from the subject and from rendered references.
 
 ## Reach
 
@@ -23,17 +25,33 @@ A successful read returns text. The design study still opens the URL and capture
 
 Install REA only from `morluto/rea`, `rea.tools`, or the `rea-agents` npm package. Trojanized copies have used similar names.
 
-## Design notes this skill already folded in
+## Design references
 
-These projects informed the craft and critique references. They are not installed as peer design authorities.
+Refero and Mobbin are reference libraries when those tools are connected. They do not replace the browser capture.
 
-- Anthropic frontend-design
-- Leonxlnx/taste-skill
-- Impeccable
-- UI UX Pro Max
-- Emil Kowalski design-engineering notes
-- Vercel web interface guidelines
-- Refero and Mobbin, when those libraries are connected
+Hallmark and Leonxlnx taste-skill stay uninstalled. The craft, floor, and critique notes live in `skills/godskill-design/references`.
+
+## Theme roster
+
+When the user wants the best taste style and design theme for a site, `godskill-design` walks these 15 sources and locks one theme. Each source keeps its own job. A source that does not serve the site stays unused.
+
+| # | Source | Job in the theme trigger |
+| --- | --- | --- |
+| 1 | affectUI | Agent and SaaS screens, after the theme is locked |
+| 2 | Anime.js | SVG draw, stagger, or a timed sequence |
+| 3 | Blender | An original 3D still or short render |
+| 4 | Lottie | A supplied or small vector loop |
+| 5 | Konva | An interactive canvas surface |
+| 6 | Motion | Interface response |
+| 7 | LUME | A lightweight 2D or 3D scene in the page |
+| 8 | Manim | A precise explainer clip |
+| 9 | gifenc | A GIF proof of the theme motion |
+| 10 | Remotion skills | A rendered film or hero video made in code |
+| 11 | Ola | Smoothing a value that keeps changing |
+| 12 | Two.js | A drawn 2D signature scene |
+| 13 | Motion Canvas | A designed explainer film |
+| 14 | Shifty | A numeric tween outside the DOM |
+| 15 | TweenJS | Tweens on an existing CreateJS surface |
 
 ## awesome-rea
 
