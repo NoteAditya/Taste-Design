@@ -1,0 +1,7 @@
+node_modules/
+.taste/
+support/rea/
+support/rea-video/
+support/vendor/
+*.log
+.DS_Store
